@@ -106,7 +106,7 @@ const projects = [
       'Baixo acoplamento e alta escalabilidade'
     ],
     techs: ['Java 17', 'Spring Boot', 'RabbitMQ', 'PostgreSQL', 'MongoDB', 'Docker'],
-    link: 'https://github.com/lucasaita1/microservices-user-email'
+    link: 'https://github.com/lucasaita1/email-microservice-rabbitmq'
   },
   {
     title: 'Event API - Clean Architecture',
