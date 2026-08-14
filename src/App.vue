@@ -19,6 +19,7 @@
 </template>
 
 <script setup>
+import { onMounted } from 'vue'
 import Navbar from './components/Navbar.vue'
 import Hero from './components/Hero.vue'
 import About from './components/About.vue'
@@ -28,6 +29,16 @@ import Skills from './components/Skills.vue'
 import Projects from './components/Projects.vue'
 import Contact from './components/Contact.vue'
 import Footer from './components/Footer.vue'
+
+onMounted(() => {
+  const script = document.createElement('script')
+
+  script.src = 'https://homolog.edustore.online/widget/v1.js?v=dc8ac287ad'
+  script.dataset.key = 'pk_live_5e86625044b9d4a48d04c4be43dfe41d07538262'
+  script.async = true
+
+  document.body.appendChild(script)
+})
 </script>
 
 <style scoped>
